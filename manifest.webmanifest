@@ -1,0 +1,17 @@
+{
+ "name": "Keladi",
+ "short_name": "Keladi",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#F3F6F8",
+ "theme_color": "#173B52",
+ "icons": [
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
